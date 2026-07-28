@@ -59,7 +59,8 @@
     blue    "#7aa2f7"
     magenta "#bb9af7"
     cyan    "#7dcfff"
-    orange  "#ff9e64")
+    orange  "#ff9e64"
+    violet  "#9d7cd8")
   "Fallback palette for `dark' variant themes (Tokyo-Night-ish).")
 
 (defconst themegen-default-light-palette
@@ -84,7 +85,8 @@
     blue    "#4078f2"
     magenta "#a626a4"
     cyan    "#0184bc"
-    orange  "#986801")
+    orange  "#986801"
+    violet  "#7a3ecc")
   "Fallback palette for `light' variant themes (One-Light-ish).")
 
 (defun themegen-default-palette (variant)

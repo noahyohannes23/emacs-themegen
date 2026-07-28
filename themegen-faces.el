@@ -12,7 +12,7 @@
 ;;
 ;;   Structure : bg bg-alt bg-hl fg fg-alt fg-dim comment accent
 ;;   Syntax    : keyword string func var type const builtin
-;;   Rainbow   : red green yellow blue magenta cyan orange
+;;   Rainbow   : red green yellow blue magenta cyan orange violet
 ;;
 ;; To cover more faces, just add entries here and regenerate.
 
@@ -82,11 +82,11 @@
     (font-lock-variable-use-face     :foreground var)
     (font-lock-property-name-face    :foreground cyan)
     (font-lock-property-use-face     :foreground cyan)
-    (font-lock-preprocessor-face     :foreground orange)
+    (font-lock-preprocessor-face     :foreground violet)
     (font-lock-negation-char-face    :foreground red)
     (font-lock-warning-face          :foreground red :weight bold)
-    (font-lock-regexp-grouping-backslash :foreground orange)
-    (font-lock-regexp-grouping-construct :foreground orange)
+    (font-lock-regexp-grouping-backslash :foreground violet)
+    (font-lock-regexp-grouping-construct :foreground violet)
 
     ;; --- Tab bar / tab line ------------------------------------------
     (tab-bar              :background bg-alt :foreground fg-dim)

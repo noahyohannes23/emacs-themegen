@@ -67,7 +67,7 @@ To make it a permanent example, drop a file in `palettes/` (copy
 |-----------|------|
 | Structure | `bg` `bg-alt` `bg-hl` `fg` `fg-alt` `fg-dim` `comment` `accent` |
 | Syntax    | `keyword` `string` `func` `var` `type` `const` `builtin` |
-| Rainbow   | `red` `green` `yellow` `blue` `magenta` `cyan` `orange` |
+| Rainbow   | `red` `green` `yellow` `blue` `magenta` `cyan` `orange` `violet` |
 
 - `bg-alt` is a slightly offset background (tooltips, sidebars); `bg-hl`
   is the selection / current-line highlight.

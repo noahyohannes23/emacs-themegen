@@ -16,9 +16,11 @@
   (require 'themegen-faces)
   (require 'ocean)
   (require 'parchment)
+  (require 'hunterxhunter)
   (make-directory out t)
   (dolist (spec (list themegen-palette-ocean
-                      themegen-palette-parchment))
+                      themegen-palette-parchment
+                      themegen-palette-hunterxhunter))
     (themegen-write spec out))
   (message "themegen: done -> %s" out))
 
