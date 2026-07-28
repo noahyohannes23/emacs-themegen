@@ -13,18 +13,19 @@ Define once, generate many. Change three colors, get a whole new theme.
 ```
 themegen.el          Core: define / generate / write
 themegen-faces.el    The face → palette-key mapping table (edit to cover more faces)
-palettes/            Example palette definitions (ocean, parchment)
-examples/build.el    Batch script that generates every example into ./themes/
+palettes/            Palette definitions (hunterxhunter)
+examples/build.el    Batch script that generates the themes into ./themes/
+themes/              Generated, committed *-theme.el output
 test/                ERT test suite
 Makefile             build / test / compile / clean
 ```
 
 ## Quick start
 
-Generate the bundled examples:
+Generate the themes:
 
 ```sh
-make build      # writes themes/ocean-theme.el and themes/parchment-theme.el
+make build      # writes themes/hunterxhunter-theme.el
 make test       # run the ERT suite
 ```
 
@@ -32,7 +33,7 @@ Then load one from a running Emacs:
 
 ```elisp
 (add-to-list 'custom-theme-load-path "/home/noahy/projects/emacs-themegen/themes")
-(load-theme 'ocean t)
+(load-theme 'hunterxhunter t)
 ```
 
 ## Defining your own theme
@@ -59,7 +60,7 @@ falls back to the variant default (`dark` or `light`).
 That writes `themes/midnight-theme.el`, ready to `load-theme`.
 
 To make it a permanent example, drop a file in `palettes/` (copy
-`palettes/ocean.el`) and add its spec to `examples/build.el`.
+`palettes/hunterxhunter.el`) and add its spec to `examples/build.el`.
 
 ## Palette keys
 
