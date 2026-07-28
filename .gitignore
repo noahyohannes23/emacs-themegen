@@ -1,0 +1,4 @@
+/themes/
+*.elc
+*-autoloads.el
+.DS_Store
