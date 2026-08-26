@@ -13,6 +13,7 @@
 ;;   Structure : bg bg-alt bg-hl fg fg-alt fg-dim comment accent
 ;;   Syntax    : keyword string func var type const builtin
 ;;   Rainbow   : red green yellow blue magenta cyan orange violet
+;;   Brackets  : bracket1 bracket2 bracket3 bracket-unmatched
 ;;
 ;; To cover more faces, just add entries here and regenerate.
 
@@ -66,16 +67,34 @@
     (show-paren-mismatch        :background red :foreground bg :weight bold)
     (show-paren-match-expression :background bg-hl)
 
+    ;; --- rainbow-delimiters ------------------------------------------
+    ;; VS Code bracket-pair colorization cycles through 3 colors; we map
+    ;; the 9 depth faces onto that repeating bracket1/bracket2/bracket3
+    ;; cycle so nesting reads exactly like VS Code.
+    (rainbow-delimiters-depth-1-face   :foreground bracket1)
+    (rainbow-delimiters-depth-2-face   :foreground bracket2)
+    (rainbow-delimiters-depth-3-face   :foreground bracket3)
+    (rainbow-delimiters-depth-4-face   :foreground bracket1)
+    (rainbow-delimiters-depth-5-face   :foreground bracket2)
+    (rainbow-delimiters-depth-6-face   :foreground bracket3)
+    (rainbow-delimiters-depth-7-face   :foreground bracket1)
+    (rainbow-delimiters-depth-8-face   :foreground bracket2)
+    (rainbow-delimiters-depth-9-face   :foreground bracket3)
+    (rainbow-delimiters-base-face      :foreground fg)
+    (rainbow-delimiters-unmatched-face  :foreground bracket-unmatched :weight bold)
+    (rainbow-delimiters-mismatched-face :foreground bracket-unmatched :weight bold)
+
     ;; --- Font lock (syntax) ------------------------------------------
+    ;; Syntax faces carry color only -- no bold/italic in code itself.
     (font-lock-builtin-face          :foreground builtin)
-    (font-lock-comment-face          :foreground comment :slant italic)
+    (font-lock-comment-face          :foreground comment)
     (font-lock-comment-delimiter-face :foreground comment)
-    (font-lock-doc-face              :foreground comment :slant italic)
+    (font-lock-doc-face              :foreground comment)
     (font-lock-doc-markup-face       :foreground builtin)
     (font-lock-constant-face         :foreground const)
-    (font-lock-function-name-face    :foreground func :weight bold)
+    (font-lock-function-name-face    :foreground func)
     (font-lock-function-call-face    :foreground func)
-    (font-lock-keyword-face          :foreground keyword :weight bold)
+    (font-lock-keyword-face          :foreground keyword)
     (font-lock-string-face           :foreground string)
     (font-lock-type-face             :foreground type)
     (font-lock-variable-name-face    :foreground var)
@@ -84,7 +103,7 @@
     (font-lock-property-use-face     :foreground cyan)
     (font-lock-preprocessor-face     :foreground violet)
     (font-lock-negation-char-face    :foreground red)
-    (font-lock-warning-face          :foreground red :weight bold)
+    (font-lock-warning-face          :foreground red)
     (font-lock-regexp-grouping-backslash :foreground violet)
     (font-lock-regexp-grouping-construct :foreground violet)
 

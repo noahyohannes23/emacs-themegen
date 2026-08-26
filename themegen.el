@@ -60,7 +60,12 @@
     magenta "#bb9af7"
     cyan    "#7dcfff"
     orange  "#ff9e64"
-    violet  "#9d7cd8")
+    violet  "#9d7cd8"
+    ;; rainbow-delimiters bracket cycle (VS Code-style gold/orchid/blue)
+    bracket1 "#ffd700"
+    bracket2 "#da70d6"
+    bracket3 "#179fff"
+    bracket-unmatched "#ff1212")
   "Fallback palette for `dark' variant themes (Tokyo-Night-ish).")
 
 (defconst themegen-default-light-palette
@@ -86,7 +91,12 @@
     magenta "#a626a4"
     cyan    "#0184bc"
     orange  "#986801"
-    violet  "#7a3ecc")
+    violet  "#7a3ecc"
+    ;; rainbow-delimiters bracket cycle (light-friendly gold/orchid/blue)
+    bracket1 "#7c6f00"
+    bracket2 "#a020a0"
+    bracket3 "#0066cc"
+    bracket-unmatched "#d00000")
   "Fallback palette for `light' variant themes (One-Light-ish).")
 
 (defun themegen-default-palette (variant)
