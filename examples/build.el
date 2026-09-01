@@ -16,9 +16,11 @@
   (require 'themegen-faces)
   (require 'hunterxhunter)
   (require 'vscode2026)
+  (require 'old-hope)
   (make-directory out t)
   (dolist (spec (list themegen-palette-hunterxhunter
-                      themegen-palette-vscode2026))
+                      themegen-palette-vscode2026
+                      themegen-palette-old-hope))
     (themegen-write spec out))
   (message "themegen: done -> %s" out))
 
