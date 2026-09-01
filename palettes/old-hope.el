@@ -14,9 +14,10 @@
 ;; from those same six token colors (red/orange/green/cyan/blue/yellow),
 ;; so nested brackets blend straight into the code.  themegen keeps the
 ;; bracket cycle in its own key group, so here the delimiters get a
-;; dedicated "saber-glow" trio pulled from hues the syntax never uses --
-;; Windu purple, hyperspace ice-cyan, and Sith rose -- so a paren can
-;; never be mistaken for a keyword, string, function, or type.
+;; dedicated trio drawn from the galaxy's materials, off the syntax hues
+;; entirely -- cloak tan-amber, robe brown, and rainstorm ship/armor grey
+;; -- so a paren can never be mistaken for a keyword, string, function, or
+;; type.
 ;;
 ;;   Anakin/Luke  blue saber    -> accent, cursor, links, prompts, strings
 ;;   Yoda/Jedi    green         -> operators
@@ -31,7 +32,7 @@
 
 (defvar themegen-palette-old-hope
   (themegen-define 'old-hope
-    :description "An Old Hope: a Star Wars dark theme ported from doom-old-hope, with saber-glow delimiters that never collide with syntax."
+    :description "An Old Hope: a Star Wars dark theme ported from doom-old-hope, with cloak/robe/ship delimiter colors that never collide with syntax."
     :variant 'dark
     :palette '(;; --- structure (doom-old-hope bg / base ramp) ------------
                bg      "#1c1d20"   ; doom bg
